@@ -40,8 +40,8 @@ class DashboardTextBoxes extends \Piwik\Plugin
             $config = new WidgetConfig();
             $config->setModule('DashboardTextBoxes');
             $config->setAction('renderTextBox');
-            $config->setCategoryId('General_Dashboard');
-            $config->setSubcategoryId('General_Overview');
+            $config->setCategoryId('Dashboard_Dashboard');
+            $config->setSubcategoryId('1');
             $config->setName($title);
             $config->setOrder(200 + $box);
             $config->setParameters(['box' => $box]);
