@@ -1,0 +1,10 @@
+{
+    "DashboardTextBoxes": {
+        "PluginDescription": "Adds configurable text box widgets that can be placed on dashboards to explain data.",
+        "DefaultWidgetName": "Text Box %s",
+        "TitleLabel": "Text Box %s Title",
+        "ContentLabel": "Text Box %s Content",
+        "ContentHelp": "Plain text only. Line breaks are preserved in the widget.",
+        "EmptyText": "This text box is empty. Configure it in Administration -> System -> Plugin Settings."
+    }
+}

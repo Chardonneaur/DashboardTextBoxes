@@ -1,0 +1,7 @@
+<div class="dashboardTextBoxWidget">
+    {% if isEmpty %}
+        <em>{{ 'DashboardTextBoxes_EmptyText'|translate }}</em>
+    {% else %}
+        <div class="dashboardTextBoxWidgetContent">{{ content|e|nl2br }}</div>
+    {% endif %}
+</div>

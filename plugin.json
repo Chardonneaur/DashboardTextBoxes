@@ -1,0 +1,20 @@
+{
+    "name": "DashboardTextBoxes",
+    "description": "Adds configurable text box widgets that can be placed on Matomo dashboards.",
+    "version": "1.0.0",
+    "theme": false,
+    "require": {
+        "matomo": ">=5.0.0,<6.0.0"
+    },
+    "authors": [
+        {
+            "name": "Chardonneaur",
+            "homepage": "https://github.com/Chardonneaur"
+        }
+    ],
+    "license": "GPL v3+",
+    "homepage": "https://github.com/Chardonneaur/DashboardTextBoxes",
+    "support": {
+        "issues": "https://github.com/Chardonneaur/DashboardTextBoxes/issues"
+    }
+}
